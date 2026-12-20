@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://www.npmjs.com/package/sophialin-context"><img src="https://img.shields.io/npm/v/sophialin-context.svg?style=flat-square" alt="npm"></a>
-<a href="https://github.com/AEmbers/sophialin-context/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/sophialin-context.svg?style=flat-square" alt="license"></a>
+<a href="https://github.com/AEmbers/sophialin-context/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20Attribution%20%2F%20MITNC--1.0-blue?style=flat-square" alt="license"></a>
 <a href="https://github.com/AEmbers/sophialin-context"><img src="https://img.shields.io/badge/GitHub-AEmbers%2Fsophialin--context-181717?style=flat-square&logo=github" alt="GitHub"></a>
 </p>
 
@@ -361,10 +361,12 @@ sophialin --no-auto-update        # 本次启动禁用自动更新
 
 ## 额外署名要求（在 MIT 之上的一条附加条款）
 
-本项目采用 MIT 许可**外加一条附加条款**：任何终端用户可见或可交互、且使用了本软件的产品或服务（无论商业或开源），须在其首页、文档或“关于/致谢”页面中注明该产品使用了 sophialin-context，并附指向本仓库的链接；纯服务端/内嵌用途随附文档声明即可。详见 [LICENSE](LICENSE) 末尾的**附加条款**。
+上游 `ranxianglei` 的 `billion-context` / `acp-kernel` 部分采用 MIT 许可**外加一条附加条款**：任何终端用户可见或可交互、且使用了本软件的产品或服务（无论商业或开源），须在其首页、文档或“关于/致谢”页面中注明该产品使用了 sophialin-context（涉及时包括 `billion-context` / `acp-kernel`），并附指向仓库的链接；纯服务端/内嵌用途随附文档声明即可。详见 [LICENSE](LICENSE) 中的**附加条款**。
 
 如果你的产品用到了本项目，欢迎提一个 issue 告知（没有强制义务），方便我们了解它被用在哪些地方。
 
 ## 许可证
 
-MIT
+分层协议授权：
+- **上游部分（`ranxianglei` / `billion-context` / `acp-kernel`）**：[MIT 许可 + 产品出处署名附加条款](LICENSE)
+- **AEmbers 新增与修改部分（`sophialin-context`）**：[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

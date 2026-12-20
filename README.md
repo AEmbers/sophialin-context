@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://www.npmjs.com/package/sophialin-context"><img src="https://img.shields.io/npm/v/sophialin-context.svg?style=flat-square" alt="npm"></a>
-<a href="https://github.com/AEmbers/sophialin-context/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/sophialin-context.svg?style=flat-square" alt="license"></a>
+<a href="https://github.com/AEmbers/sophialin-context/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20Attribution%20%2F%20MITNC--1.0-blue?style=flat-square" alt="license"></a>
 <a href="https://github.com/AEmbers/sophialin-context"><img src="https://img.shields.io/badge/GitHub-AEmbers%2Fsophialin--context-181717?style=flat-square&logo=github" alt="GitHub"></a>
 </p>
 
@@ -450,10 +450,12 @@ Client-side plugins for pi / omp / opencode ship inside `sophialin-context` (`di
 
 ## Attribution requirement (one term on top of MIT)
 
-This project is MIT-licensed **plus one additional term**: any product or service (commercial or open source) whose users can see or interact with it and which uses this software must attribute it — stating that it uses sophialin-context with a link back to this repository — on its home page, documentation, or About/Credits page. Pure server-side/embedded use satisfies this via shipped documentation. See the **Additional Term** at the end of [LICENSE](LICENSE).
+Upstream `billion-context` / `acp-kernel` portions by `ranxianglei` are MIT-licensed **plus one additional term**: any product or service (commercial or open source) whose users can see or interact with it and which uses this software must attribute it — stating that it uses sophialin-context (and `billion-context` / `acp-kernel` where applicable) with a link back to the repository — on its home page, documentation, or About/Credits page. Pure server-side/embedded use satisfies this via shipped documentation. See the **Additional Term** in [LICENSE](LICENSE).
 
 If you build on this project, we'd love to hear about it: open an issue (no obligation) so we can track where it's used.
 
 ## License
 
-MIT
+Dual-layered licensing:
+- **Upstream (`ranxianglei` / `billion-context` / `acp-kernel`)**: [MIT License + Additional Term (Attribution on Product Surfaces)](LICENSE)
+- **AEmbers additions and modifications (`sophialin-context`)**: [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

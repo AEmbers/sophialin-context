@@ -22,7 +22,7 @@
 | npm package | `sophialin-context` |
 | CLI | `sophialin` / `sophialin-proxy` |
 | GitHub | https://github.com/AEmbers/sophialin-context |
-| License | MIT |
+| License | SEE LICENSE IN LICENSE (Upstream MIT + Attribution; AEmbers MITNC-1.0) |
 
 ## 2. Architecture
 
